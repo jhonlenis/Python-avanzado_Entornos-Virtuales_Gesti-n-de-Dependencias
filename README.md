@@ -207,21 +207,4 @@ y clases son accesibles desde afuera, siguiendo el principio de encapsulamiento.
 
 > 📽️ **Link del video en YouTube:**
 >
-> 🔗 _(Pendiente — se actualizará una vez grabado el video)_
-
-En el video se reflexiona sobre:
-
-- **Ventajas de modularizar:** dividir el código en módulos hace que cada archivo
-  tenga una sola responsabilidad, facilitando el mantenimiento, la lectura del código
-  y el trabajo en equipo sin conflictos.
-
-- **Importancia de aislar dependencias:** los entornos virtuales evitan que las
-  librerías de un proyecto interfieran con otros proyectos en el mismo computador,
-  y permiten reproducir el entorno exacto en cualquier máquina usando `requirements.txt`.
-
-- **Uso seguro de variables de entorno:** guardar datos sensibles como contraseñas
-  o tokens en el archivo `.env` (excluido del repositorio) evita exponer información
-  privada en GitHub y hace que la aplicación sea más segura y flexible para diferentes
-  entornos (desarrollo, producción).
-
----
+> https://youtu.be/pVkVbhXYjSE
